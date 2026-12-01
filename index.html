@@ -612,6 +612,9 @@ const CASES = [
   { g:"claude", k:"watch", title:"Gulf Chronic Disease Watch", by:"Claude artifact · WHO data · 2026", url:"https://claude.ai/artifact/Adyt7ckMZNwcC1VpwRYuEr",
     points:["Tracks diabetes, obesity, high blood pressure and early chronic-disease deaths across the six Gulf states since 2000, with India alongside for comparison.","Built on WHO Global Health Observatory data; a change is only called real when WHO's uncertainty ranges do not overlap.","Includes a pandemic-year anomaly check, a payer view on diabetes treatment coverage, and the data quirks I found."],
     tags:["Dashboard","Population health","WHO data"], ai:["Claude"] },
+  { g:"claude", k:"radar", title:"Dubai Health Money Radar", by:"Claude artifact · Updated weekly · 2026", url:"https://claude.ai/artifact/7PYZqPuVy4tv63mTWiH6Y8",
+    points:["A weekly, plain-English record of who pays for healthcare in Dubai: DHA and insurance rule changes, public health funding, new facilities, and premium and market moves.","Every update is explained twice, once for residents and once for the industry, and labelled as in force or announced, with its source linked.","Includes a radar chart of updates by topic and age, a money-flow diagram of who pays whom, and a comparison with the US system."],
+    tags:["Dashboard","Health insurance","Policy tracking"], ai:["Claude (research, writing, weekly updates)"] },
   { g:"claude", k:"deals", title:"Biopharma Deal Radar", by:"Claude artifact · 2026", url:"https://claude.ai/artifact/CHbfJAABRZAxzf44hTQ5EE",
     points:["Plain-English tracker of biopharma deals across the USA, India and the UAE and Gulf: acquisitions, mergers, startup funding and licensing.","Filter by region, deal type and health area, with charts of the biggest deals and most active buyers.","Also has a competition table, a quiz, interview talking points and a jargon list."],
     tags:["Dashboard","Market intelligence","Health tech"], ai:["Claude"] },
@@ -638,7 +641,7 @@ const CASES = [
 /* Each project has its own animated illustration. To use a real screenshot instead, add  img:"your-file.png"  to that project. */
 const KEYS=["funding","clinic","command","radar","browser","pulse","watch","deals","phone","ribbon","community","flowers","shield","review"];
 const PALK={funding:["#ff7a59","#7b5cff","#ffd166"],clinic:["#43d9ad","#2a6df4","#a0c4ff"],command:["#7b5cff","#2a6df4","#ef476f"],radar:["#2a6df4","#7b5cff","#43d9ad"],couple:["#ef476f","#7b5cff","#ffd166"],fridge:["#43d9ad","#2a6df4","#ffd166"],browser:["#2b2d42","#7b5cff","#ffd166"],phone:["#ff7a59","#ef476f","#ffd166"],ribbon:["#ef476f","#ff7a59","#ffd166"],community:["#43d9ad","#7b5cff","#ffd166"],flowers:["#2a6df4","#43d9ad","#ffd166"],shield:["#2b2d42","#2a6df4","#43d9ad"],review:["#7b5cff","#ef476f","#ffd166"]};
-PALK.pulse=["#2f7a5b","#2a6df4","#ffd166"];PALK.watch=["#1f5d6b","#7b5cff","#ffd166"];PALK.deals=["#2f6feb","#d9660a","#0e9f6e"];
+PALK.pulse=["#2f7a5b","#2a6df4","#ffd166"];PALK.watch=["#1f5d6b","#7b5cff","#ffd166"];PALK.deals=["#2f6feb","#d9660a","#0e9f6e"];PALK.radar=["#06403d","#00908a","#f1c76e"];
 const INK="#0a0a0a", F="font-family=\"Inter Tight,sans-serif\"";
 const pt=(r,k)=>{const a=(k*60-90)*Math.PI/180;return [200+r*Math.cos(a),150+r*Math.sin(a)]};
 const poly=v=>v.map((x,k)=>pt(x*100,k).map(n=>n.toFixed(1)).join(',')).join(' ');
