@@ -603,9 +603,9 @@ const GROUPS=[
   {id:"mph",title:"Master of Public Health",desc:"Public health projects from my Master of Public Health at Torrens University in Melbourne, Australia."}
 ];
 const CASES = [
-  { g:"claude", k:"funding", title:"Health Tech Funding Tracker", by:"Independent build · 2026", url:"https://roshan89rmv-create.github.io/healthtech-funding-tracker/",
-    points:["Live dashboard tracking venture funding rounds in digital health, filterable by stage and sortable, with light and dark mode.","Seeded with real H1 2026 market data from Rock Health ($7.4B across 244 deals) plus individual rounds, each linked to its source.","Curated snapshot updated as new rounds are tracked."],
-    tags:["Dashboard","Funding data"], ai:["Claude (design, logic, deployment)","Vercel"] },
+  { g:"claude", k:"funding", title:"Health Tech Funding Tracker", by:"Claude artifact · Updated weekly · 2026", url:"https://claude.ai/artifact/XyhcDQsn7LXfkPzWSDFFzw",
+    points:["Live dashboard of venture funding rounds in digital health and health tech, filterable by stage and sortable, with light and dark mode.","Market tiles use Rock Health data ($11.1B raised by U.S. digital health startups through Q3 2026), and every round links to its source.","New rounds are researched and added every Monday."],
+    tags:["Dashboard","Funding data"], ai:["Claude (research, design, weekly updates)"] },
   { g:"claude", k:"pulse", title:"Employer Wellbeing Pulse", by:"Claude artifact · Illustrative data · 2026", url:"https://claude.ai/artifact/W7kaZqsZxzKY6NJ4vkeDP2",
     points:["Year-one report for an HR manager after a corporate health screening: who joined, what was found, who acted on results, and whether it was worth it.","Includes an account-manager view that flags which employer clients need attention before renewal.","Drawn from my six years managing corporate health accounts. Client and figures are fictional."],
     tags:["Dashboard","Corporate wellbeing","Client engagement"], ai:["Claude"] },
@@ -656,7 +656,7 @@ const ART={
   +`<line x1="40" y1="240" x2="360" y2="240" stroke="#fff" stroke-width="2" opacity=".7"/>
   <path d="M76 190 L126 160 L176 172 L226 112 L276 130 L326 70" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="420" style="animation:draw 4s ease-in-out infinite"/>
   <circle class="a" cx="326" cy="70" r="9" fill="${P[2]}" style="animation:pulse 2s ease-in-out infinite"/>
-  <text x="40" y="60" font-size="30" font-weight="700" fill="#fff" ${F}>$7.4B</text><text x="40" y="80" font-size="12" fill="#fff" opacity=".85" ${F}>244 deals · H1 2026</text>`;
+  <text x="40" y="60" font-size="30" font-weight="700" fill="#fff" ${F}>$11.1B</text><text x="40" y="80" font-size="12" fill="#fff" opacity=".85" ${F}>358 deals · 2026 to Q3</text>`;
  },
  clinic(P){
   return `<rect x="48" y="36" width="304" height="228" rx="14" fill="#fff" opacity=".94"/>
